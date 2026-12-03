@@ -81,7 +81,7 @@ function prepareContactRequest(requestType) {
     maintenance: { value: 'Forfait mensuel', subject: 'Demande de forfait maintenance - site web' },
     renfort: { value: 'Renfort informatique', subject: 'Demande de renfort informatique - site web' },
     audit: { value: 'Audit informatique complet', subject: 'Demande d’audit informatique complet - site web' },
-    express: { value: 'Échange express offert (30 min)', subject: 'Demande échange express offert - site web' }
+    express: { value: 'Audit express offert (30 min)', subject: 'Demande d’audit express offert - site web' }
   }[requestType];
   if (requestDetails) {
     const needSelect = leadForm.querySelector('[name="need_type"]');

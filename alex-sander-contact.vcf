@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:individual
+FN:Alex Sander Maida Llaveta
+NICKNAME:Alex Sander
+ORG:Alex Sander IT
+TITLE:Support informatique indépendant
+ROLE:Administration systèmes et réseaux
+TEL;VALUE=uri;TYPE="work,cell";PREF=1:tel:+33752341852
+EMAIL;TYPE=work;PREF=1:alex@alexsander-it.fr
+URL;TYPE=work:https://alexsander-it.fr/
+LANG:fr
+NOTE:Interventions sur site jusqu’à 45 km autour de Jonquières-Saint-Vi
+ ncent. Assistance à distance.
+UID:https://alexsander-it.fr/alex-sander-contact.vcf
+END:VCARD

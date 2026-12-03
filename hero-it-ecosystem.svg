@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="scenePlatform" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58636e" stop-opacity=".25"/><stop offset="1" stop-color="#171a1f" stop-opacity=".7"/></linearGradient>
+    <linearGradient id="sceneRack" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#68737d"/><stop offset=".48" stop-color="#343b43"/><stop offset="1" stop-color="#20252b"/></linearGradient>
+    <linearGradient id="sceneScreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef1f3"/><stop offset="1" stop-color="#abb5be"/></linearGradient>
+    <linearGradient id="sceneRoute" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#73818e" stop-opacity=".18"/><stop offset=".5" stop-color="#c4ccd3" stop-opacity=".58"/><stop offset="1" stop-color="#748492" stop-opacity=".2"/></linearGradient>
+    <radialGradient id="sceneGlow"><stop stop-color="#bdc7d0" stop-opacity=".12"/><stop offset="1" stop-color="#bdc7d0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .scene-grid path{fill:none;stroke:#c7cfd6;stroke-opacity:.032;stroke-width:1}
+    .scene-platform-top{fill:url(#scenePlatform);stroke:#b6c0c8;stroke-opacity:.2;stroke-width:1.2}
+    .scene-platform-front{fill:#22272d;fill-opacity:.72;stroke:#aeb8c1;stroke-opacity:.14}
+    .scene-platform-side{fill:#171b20;fill-opacity:.8;stroke:#aeb8c1;stroke-opacity:.14}
+    .scene-platform-line{fill:none;stroke:#bfc8cf;stroke-opacity:.11;stroke-width:1}
+    .scene-route{fill:none;stroke:url(#sceneRoute);stroke-width:2;stroke-linecap:round}
+    .scene-route-flow{fill:none;stroke:#d6dde2;stroke-width:1.4;stroke-dasharray:2 22;stroke-linecap:round;opacity:.5;animation:dataFlow 26s linear infinite}
+    .scene-shadow{fill:#050607;opacity:.38}
+    .scene-monitor-frame{fill:url(#sceneRack);stroke:#aeb8c1;stroke-opacity:.52;stroke-width:1.3}
+    .scene-monitor-screen{fill:url(#sceneScreen);stroke:#e3e7ea;stroke-opacity:.46;stroke-width:1}
+    .scene-screen-topbar{stroke:#77838e;stroke-opacity:.48;stroke-width:1}
+    .scene-screen-dot{fill:#64717d;opacity:.78}
+    .scene-ui-card{fill:#d9dfe3;fill-opacity:.68;stroke:#7b8792;stroke-opacity:.22;stroke-width:.7}
+    .scene-ui-line{fill:none;stroke:#77848f;stroke-opacity:.55;stroke-width:1.4;stroke-linecap:round}
+    .scene-ui-chart{fill:none;stroke:#536779;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .scene-monitor-stand{fill:#697681;stroke:#bac2c9;stroke-opacity:.26}
+    .scene-monitor-base{fill:#858f98}
+    .scene-keyboard{fill:#30373e;stroke:#aeb8c1;stroke-opacity:.4;stroke-width:1}
+    .scene-keyboard-lines{fill:none;stroke:#c1c9cf;stroke-opacity:.36;stroke-width:1;stroke-linecap:round}
+    .scene-rack-top{fill:#68737d;stroke:#bdc5cc;stroke-opacity:.32;stroke-width:1.2}
+    .scene-rack-front{fill:url(#sceneRack);stroke:#b7c0c8;stroke-opacity:.37;stroke-width:1.2}
+    .scene-rack-side{fill:#252b31;stroke:#aeb8c1;stroke-opacity:.3;stroke-width:1.2}
+    .scene-rack-units path{fill:#171b20;fill-opacity:.68;stroke:#bbc4cb;stroke-opacity:.32;stroke-width:1}
+    .scene-rack-slots{fill:none;stroke:#a9b3bc;stroke-opacity:.58;stroke-width:1.5;stroke-linecap:round}
+    .scene-rack-lights{fill:#c9d1d7;animation:statusPulse 3.8s ease-in-out infinite}
+    .scene-rack-side-detail{fill:none;stroke:#b4bdc5;stroke-opacity:.22;stroke-width:1.2}
+    .scene-cloud-shape{fill:#252b31;fill-opacity:.84;stroke:#bdc6cd;stroke-opacity:.44;stroke-width:1.4}
+    .scene-cloud-icon{fill:none;stroke:#c5cdd3;stroke-opacity:.78;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .scene-cloud-status{fill:#c8d0d6;animation:statusPulse 3.4s ease-in-out infinite}
+    .scene-wifi-arc{fill:none;stroke:#c5cdd3;stroke-opacity:.5;stroke-width:2;stroke-linecap:round}
+    .scene-access-point{fill:#59646e;stroke:#b9c2ca;stroke-opacity:.48;stroke-width:1.2}
+    .scene-access-front{fill:#353c44;stroke:#aeb8c1;stroke-opacity:.3}
+    .scene-access-side{fill:#252b31;stroke:#aeb8c1;stroke-opacity:.3}
+    .scene-access-light{fill:#c8d0d6;animation:statusPulse 3.6s ease-in-out infinite}
+    .scene-label rect{fill:#171b20;fill-opacity:.88;stroke:#b9c3cb;stroke-opacity:.3;stroke-width:1}
+    .scene-label circle{fill:#b8c2ca;opacity:.82}
+    .scene-label text{fill:#e0e4e8;font:700 11px Arial,sans-serif;letter-spacing:1.5px}
+    @keyframes dataFlow{to{stroke-dashoffset:-240}}
+    @keyframes statusPulse{0%,100%{opacity:.36}50%{opacity:.95}}
+    @media(prefers-reduced-motion:reduce){.scene-route-flow,.scene-rack-lights,.scene-cloud-status,.scene-access-light{animation:none}}
+  </style>
+  <ellipse cx="1205" cy="570" rx="520" ry="390" fill="url(#sceneGlow)"/>
+  <g class="scene-grid"><path d="M790 330H1590M790 470H1590M790 610H1590M790 750H1590M900 270V835M1100 270V835M1300 270V835M1500 270V835"/></g>
+  <g class="scene-platform"><path class="scene-platform-top" d="M812 682 1190 468 1564 683 1181 883Z"/><path class="scene-platform-front" d="m812 682 369 201v16L812 698z"/><path class="scene-platform-side" d="m1181 883 383-200v16l-383 200z"/><path class="scene-platform-line" d="m861 683 320 174 328-173M930 650l314 174M1002 610l316 173"/></g>
+  <g class="scene-routes"><path class="scene-route" d="M1002 536C1061 520 1084 490 1144 476"/><path class="scene-route" d="M1284 431C1350 402 1380 373 1422 363"/><path class="scene-route" d="M1280 572C1350 586 1382 622 1420 652"/><path class="scene-route-flow" d="M1002 536C1061 520 1084 490 1144 476M1284 431C1350 402 1380 373 1422 363M1280 572C1350 586 1382 622 1420 652"/></g>
+  <g class="scene-workstation">
+    <ellipse class="scene-shadow" cx="956" cy="635" rx="112" ry="12"/>
+    <rect class="scene-monitor-frame" x="890" y="454" width="136" height="97" rx="8"/><rect class="scene-monitor-screen" x="897" y="461" width="122" height="82" rx="4"/>
+    <path class="scene-screen-topbar" d="M901 474h114"/><circle class="scene-screen-dot" cx="905" cy="468" r="1.8"/><circle class="scene-screen-dot" cx="912" cy="468" r="1.8"/><circle class="scene-screen-dot" cx="919" cy="468" r="1.8"/>
+    <rect class="scene-ui-card" x="905" y="481" width="34" height="50" rx="3"/><path class="scene-ui-line" d="M911 490h21M911 497h16M911 509h21M911 516h14"/>
+    <rect class="scene-ui-card" x="944" y="481" width="68" height="50" rx="3"/><path class="scene-ui-chart" d="M952 519v-12l9-7 8 4 12-13 8 7 13-10"/>
+    <path class="scene-monitor-stand" d="M942 551h32l8 20h-48z"/><path class="scene-monitor-base" d="M923 572h71l12 6h-95z"/>
+    <path class="scene-keyboard" d="m865 604 91-30 87 31-91 34z"/><path class="scene-keyboard-lines" d="m890 605 64-21m-51 28 63-21m-48 28 63-21m-47 28 64-21"/>
+  </g>
+  <g class="scene-rack">
+    <ellipse class="scene-shadow" cx="1216" cy="661" rx="129" ry="14"/>
+    <path class="scene-rack-top" d="m1105 374 103-47 119 43-104 49z"/><path class="scene-rack-front" d="m1105 374 118 45v229l-118-48z"/><path class="scene-rack-side" d="m1223 419 104-49v229l-104 49z"/>
+    <g class="scene-rack-units"><path d="m1115 394 97 37v47l-97-37z"/><path d="m1115 450 97 37v47l-97-37z"/><path d="m1115 506 97 37v47l-97-37z"/></g>
+    <g class="scene-rack-slots"><path d="m1138 411 60 23m-60-14 40 15m-40 42 60 23m-60-14 40 15m-40 42 60 23m-60-14 40 15"/></g>
+    <g class="scene-rack-lights"><circle cx="1126" cy="414" r="2.5"/><circle cx="1126" cy="470" r="2.5"/><circle cx="1126" cy="526" r="2.5"/></g>
+    <path class="scene-rack-side-detail" d="m1241 437 62-29m-62 41 62-29m-62 41 62-29m-62 41 62-29m-62 41 62-29m-62 41 62-29m-62 41 62-29"/>
+  </g>
+  <g class="scene-cloud">
+    <ellipse class="scene-shadow" cx="1454" cy="419" rx="89" ry="9"/>
+    <path class="scene-cloud-shape" d="M1390 362c0-17 13-30 30-30 8-23 43-26 55-3 18-1 32 12 32 30 0 17-14 30-31 30h-55c-18 0-31-11-31-27Z"/>
+    <path class="scene-cloud-icon" d="M1448 353v31m-12-12 12 12 12-12M1433 365h-9c-8 0-13-5-13-12s5-12 13-12c4-16 28-17 34-1"/><circle class="scene-cloud-status" cx="1490" cy="350" r="4"/>
+  </g>
+  <g class="scene-network">
+    <ellipse class="scene-shadow" cx="1456" cy="704" rx="93" ry="10"/>
+    <path class="scene-wifi-arc" d="M1421 630c20-18 50-18 70 0M1431 641c14-12 36-12 50 0M1443 652c8-6 18-6 26 0"/>
+    <path class="scene-access-point" d="m1388 665 67-27 72 27-68 29z"/><path class="scene-access-front" d="m1388 665 71 29v24l-71-29z"/><path class="scene-access-side" d="m1459 694 68-29v24l-68 29z"/><circle class="scene-access-light" cx="1415" cy="679" r="2.5"/><circle class="scene-access-light" cx="1428" cy="684" r="2.5"/>
+  </g>
+  <g class="scene-labels"><g class="scene-label" transform="translate(875 420)"><rect width="108" height="26" rx="13"/><circle cx="14" cy="13" r="3"/><text x="26" y="17">SUPPORT</text></g><g class="scene-label" transform="translate(1150 300)"><rect width="116" height="26" rx="13"/><circle cx="14" cy="13" r="3"/><text x="26" y="17">SYSTÈMES</text></g><g class="scene-label" transform="translate(1410 286)"><rect width="89" height="26" rx="13"/><circle cx="14" cy="13" r="3"/><text x="26" y="17">CLOUD</text></g><g class="scene-label" transform="translate(1415 746)"><rect width="96" height="26" rx="13"/><circle cx="14" cy="13" r="3"/><text x="26" y="17">RÉSEAU</text></g></g>
+</svg>
