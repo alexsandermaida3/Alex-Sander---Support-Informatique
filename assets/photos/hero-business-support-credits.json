@@ -1,0 +1,10 @@
+{
+  "type": "Illustration photographique générée par IA",
+  "tool": "OpenAI image generation — outil intégré",
+  "subject": "Accompagnement d’un professionnel sur un ordinateur portable dans un bureau de petite entreprise",
+  "usage": "Illustration des pages d’accueil et Support & dépannage ; ne représente pas Alex, un client réel ou un bureau réellement occupé.",
+  "variants": [
+    "hero-business-support.jpg",
+    "hero-business-support-mobile.jpg"
+  ]
+}

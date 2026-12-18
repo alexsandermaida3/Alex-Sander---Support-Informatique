@@ -2,7 +2,7 @@
   "type": "Illustration générée par IA pour Alex Sander IT",
   "tool": "OpenAI image generation — outil intégré",
   "subject": "Espace informatique de PME avec poste de travail et baie réseau compacte",
-  "usage": "Bandeau d’accueil décoratif ; ne représente pas une installation ou une référence client.",
+  "usage": "Illustration des pages Services et Réalisations ; montre un espace de PME fictif, sans représenter une installation ou une référence client.",
   "variants": [
     { "file": "hero-pme-workspace.jpg", "width": 1672, "height": 941, "composition": "Panoramique pour écrans larges" },
     { "file": "hero-pme-workspace-mobile.jpg", "width": 941, "height": 1672, "composition": "Verticale pour écrans en portrait" }
