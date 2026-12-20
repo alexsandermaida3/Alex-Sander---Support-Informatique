@@ -206,7 +206,7 @@ body { color: var(--ink); font-size: 16px; letter-spacing: -.012em; }
   .audience-profile-footer>a:hover { transform: none; }
 }
 
-/* Tarifs : trois offres comparables et un audit indépendant au-dessus. */
+/* Tarifs : audit compact à part, puis quatre offres organisées en deux colonnes. */
 #tarifs { padding: 100px 0 86px; background: #f4f5f5; }
 #tarifs .tariff-heading { max-width: none; grid-template-columns: minmax(0,1.3fr) minmax(0,.8fr); gap: 14px 56px; margin-bottom: 38px; }
 #tarifs .tariff-heading .eyebrow { color: #526778; font-size: 11px; }
@@ -214,20 +214,40 @@ body { color: var(--ink); font-size: 16px; letter-spacing: -.012em; }
 #tarifs .tariff-heading h2 span { color: #78838b; }
 #tarifs .tariff-heading>p:last-child { max-width: 430px; margin-bottom: 3px; color: #58656e; font-size: 16px; line-height: 1.7; }
 
-#tarifs .pricing-audit-card { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 28px 48px; margin: 0 0 28px; padding: 30px 34px; border: 1px solid #303b45; border-radius: 12px; background: #222b33; box-shadow: none; }
-#tarifs .pricing-audit-card .price-type { color: #bbcbd5; font-size: 10px; letter-spacing: 1.4px; }
-#tarifs .full-audit-copy h3 { margin: 10px 0; color: #fff; font-size: clamp(24px,2.4vw,30px); line-height: 1.25; letter-spacing: -.035em; }
-#tarifs .full-audit-copy p { max-width: 650px; margin: 0; color: #dde3e7; font-size: 15px; line-height: 1.65; }
-#tarifs .full-audit-copy .audit-credit { margin-top: 12px; color: #b9c6cf; font-size: 13px; }
-#tarifs .audit-booking { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 210px; }
-#tarifs .full-audit-price { display: flex; justify-content: center; align-items: baseline; gap: 12px; }
-#tarifs .full-audit-price del { color: #b3bec6; font-size: 17px; }
-#tarifs .full-audit-price b { color: #fff; font: 700 46px/1.05 Manrope,sans-serif; letter-spacing: -2px; }
-#tarifs .audit-price-label { color: #c6d1d8; font-size: 12px; }
-#tarifs .audit-booking-link { display: inline-flex; width: 100%; min-height: 46px; align-items: center; justify-content: center; gap: 20px; margin-top: 6px; padding: 12px 20px; border: 1px solid #edf1f3; border-radius: 6px; background: #edf1f3; color: #202b34; font-size: 13px; font-weight: 700; transition: background .2s,transform .2s; }
-#tarifs .audit-booking-link:hover { background: #fff; transform: translateY(-2px); }
-#tarifs .audit-booking-link:active { transform: translateY(0); }
-
+#tarifs .pricing-express-banner { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(240px,.65fr); align-items: center; gap: 20px 34px; margin: 0 0 36px; padding: 24px 28px; border: 1px solid #dfe4e6; border-left: 4px solid #71899a; border-radius: 13px; background: linear-gradient(120deg,#f7f8f7 0%,#fff 72%); }
+#tarifs .pricing-express-copy .price-type { color: #607380; font: 700 9px/1.4 'DM Sans',sans-serif; letter-spacing: 1px; }
+#tarifs .pricing-express-copy h3 { margin: 8px 0 7px; color: #232d35; font: 700 clamp(21px,2.1vw,26px)/1.22 Manrope,sans-serif; letter-spacing: -.6px; }
+#tarifs .pricing-express-copy>p { max-width: 76ch; margin: 0; color: #58656e; font-size: 14px; line-height: 1.6; }
+#tarifs .pricing-express-copy .pricing-express-note { margin-top: 8px; color: #73808a; font-size: 11px; }
+#tarifs .pricing-express-note a { color: #46657a; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+#tarifs .pricing-express-action { display: flex; align-items: flex-start; flex-direction: column; gap: 10px; padding-left: 26px; border-left: 1px solid #dfe5e8; }
+#tarifs .pricing-express-action>strong { color: #233c4d; font: 700 28px/1.1 Manrope,sans-serif; letter-spacing: -.8px; }
+#tarifs .pricing-express-action>strong small { display: block; margin-top: 4px; color: #64747f; font: 500 11px/1.5 'DM Sans',sans-serif; letter-spacing: 0; }
+#tarifs .pricing-express-action .launch-offer-cta { width: 100%; min-height: 44px; justify-content: center; padding: 10px 14px; border-radius: 6px; font-size: 12px; }
+#tarifs .pricing-daily-label { margin: 0 0 12px; color: #526778; font-size: 10px; letter-spacing: 1px; }
+#tarifs .pricing-punctual { margin-top: 44px; padding-top: 30px; border-top: 0; }
+#tarifs .pricing-punctual-heading { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: 14px 50px; align-items: end; margin-bottom: 20px; }
+#tarifs .pricing-punctual-heading .eyebrow { margin: 0 0 7px; color: #526778; font-size: 10px; }
+#tarifs .pricing-punctual-heading h3 { margin: 0; color: #232d35; font: 700 clamp(23px,2.4vw,30px)/1.2 Manrope,sans-serif; letter-spacing: -.045em; }
+#tarifs .pricing-punctual-heading>p { max-width: 440px; margin: 0 0 2px; color: #58656e; font-size: 14px; line-height: 1.65; }
+#tarifs .pricing-punctual-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; align-items: stretch; }
+#tarifs .pricing-punctual-grid .pricing-audit-card,#tarifs .pricing-punctual-grid .pricing-project-card { display: flex; min-width: 0; min-height: 100%; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 27px; border: 1px solid #dce2e5; border-radius: 12px; background: #fff; box-shadow: none; }
+#tarifs .pricing-punctual-grid .price-type { color: #607380; font: 700 9px/1.4 'DM Sans',sans-serif; letter-spacing: 1px; }
+#tarifs .pricing-punctual-grid h4 { margin: 14px 0 9px; color: #232d35; font: 700 22px/1.25 Manrope,sans-serif; letter-spacing: -.6px; }
+#tarifs .pricing-punctual-grid .full-audit-copy p,#tarifs .pricing-punctual-grid .tariff-intro { margin: 0; color: #5a6770; font-size: 14px; line-height: 1.6; }
+#tarifs .pricing-punctual-grid .audit-booking { display: flex; flex: 1; align-items: stretch; flex-direction: column; justify-content: flex-end; gap: 3px; min-width: 0; margin: auto 0 0; padding-top: 18px; border-top: 1px solid #e7ebed; }
+#tarifs .pricing-punctual-grid .full-audit-price { display: flex; align-items: baseline; gap: 10px; }
+#tarifs .pricing-punctual-grid .full-audit-price del { color: #8a969e; font-size: 14px; }
+#tarifs .pricing-punctual-grid .full-audit-price b { color: #202c35; font: 700 36px/1.05 Manrope,sans-serif; letter-spacing: -1.3px; }
+#tarifs .pricing-punctual-grid .audit-price-label { color: #64747f; font-size: 12px; }
+#tarifs .pricing-punctual-grid .audit-booking-link { display: inline-flex; width: 100%; min-height: 48px; align-items: center; justify-content: center; margin-top: 13px; padding: 12px 16px; border: 1px solid #dfe5e8; border-radius: 6px; background: #f3f5f6; color: #2e4556; font-size: 13px; font-weight: 700; text-align: center; transition: transform .2s,box-shadow .2s,background .2s,border-color .2s; }
+#tarifs .pricing-punctual-grid .audit-booking-link:hover { transform: translateY(-2px); border-color: #b9c9d3; background: #e9eff2; box-shadow: 0 5px 12px rgb(34 56 72 / 10%); }
+#tarifs .pricing-punctual-grid .audit-booking-link:active { transform: translateY(0) scale(.98); box-shadow: none; }
+#tarifs .pricing-punctual-grid .pricing-project-card .tariff-price-block { margin-top: 19px; }
+#tarifs .pricing-punctual-grid .pricing-project-card .tariff-rate { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+#tarifs .pricing-punctual-grid .pricing-project-card .tariff-rate strong { font-size: 38px; }
+#tarifs .pricing-punctual-grid .pricing-project-card .tariff-secondary { flex: 1; margin: 18px 0 0; font-size: 13px; line-height: 1.65; }
+#tarifs .pricing-punctual-grid .pricing-project-card .tariff-button { min-height: 48px; margin-top: 20px; }
 #tarifs .tariff-card-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; align-items: stretch; }
 #tarifs .tariff-card { min-width: 0; min-height: 0; padding: 27px; border: 1px solid #dce2e5; border-radius: 12px; background: #fff; box-shadow: none; transition: border-color .2s,box-shadow .2s,transform .2s; }
 #tarifs .tariff-card:hover { transform: translateY(-2px); border-color: #a9bbc6; box-shadow: 0 12px 24px rgb(30 41 50 / 6%); }
@@ -280,8 +300,11 @@ body { color: var(--ink); font-size: 16px; letter-spacing: -.012em; }
 #tarifs .pricing-conditions p { margin: 0; color: #677680; font-size: 12px; line-height: 1.7; }
 #tarifs .pricing-conditions b { color: #475d6c; font-weight: 700; }
 #tarifs .pricing-conditions p:last-child { text-align: right; }
-@media (min-width: 861px) and (max-width: 1100px) {
-  #tarifs .tariff-card-grid { gap: 12px; }
+@media (min-width: 601px) and (max-width: 1100px) {
+  #tarifs .pricing-express-banner { grid-template-columns: minmax(0,1fr) minmax(210px,.55fr); gap: 18px 24px; }
+  #tarifs .tariff-card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+  #tarifs .tariff-card-grid .tariff-card:last-child { grid-column: 1/-1; width: min(100%,calc((100% - 16px)/2)); justify-self: center; }
+  #tarifs .pricing-punctual-heading { gap: 14px 28px; }
   #tarifs .tariff-card { padding: 21px 18px; }
   #tarifs .tariff-card h3 { font-size: 20px; }
   #tarifs .tariff-intro { font-size: 14px; }
@@ -293,11 +316,15 @@ body { color: var(--ink); font-size: 16px; letter-spacing: -.012em; }
   #tarifs { padding: 76px 0; }
   #tarifs .tariff-heading { grid-template-columns: 1fr; gap: 14px; }
   #tarifs .tariff-heading>p:last-child { max-width: 630px; }
-  #tarifs .tariff-card-grid { grid-template-columns: 1fr; gap: 20px; }
+  #tarifs .tariff-card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+  #tarifs .tariff-card-grid .tariff-card:last-child { grid-column: 1/-1; width: min(100%,calc((100% - 16px)/2)); justify-self: center; }
   #tarifs .tariff-card { padding: 28px; }
   #tarifs .tariff-intro { min-height: 0; }
   #tarifs .tariff-card .tariff-secondary { flex: 0 0 auto; }
-  #tarifs .pricing-audit-card { gap: 24px; padding: 28px; }
+  #tarifs .pricing-express-banner { grid-template-columns: 1fr; gap: 15px; padding: 22px; }
+  #tarifs .pricing-express-action { align-items: center; flex-direction: row; justify-content: space-between; gap: 16px; padding: 16px 0 0; border-top: 1px solid #dfe5e8; border-left: 0; }
+  #tarifs .pricing-express-action .launch-offer-cta { width: auto; }
+  #tarifs .pricing-punctual-heading { grid-template-columns: 1fr; gap: 10px; }
   #tarifs .pricing-conditions { grid-template-columns: 1fr; gap: 12px; }
   #tarifs .pricing-conditions p:last-child { text-align: left; }
 }
@@ -306,20 +333,27 @@ body { color: var(--ink); font-size: 16px; letter-spacing: -.012em; }
   #tarifs .tariff-heading { margin-bottom: 28px; }
   #tarifs .tariff-heading h2 { font-size: clamp(32px,8vw,40px); }
   #tarifs .tariff-heading>p:last-child { font-size: 15px; }
-  #tarifs .pricing-audit-card { grid-template-columns: 1fr; gap: 23px; padding: 24px; }
-  #tarifs .audit-booking { min-width: 0; align-items: flex-start; padding-top: 20px; border-top: 1px solid #4a555e; }
-  #tarifs .audit-booking-link { max-width: 100%; justify-content: space-between; }
+  #tarifs .pricing-express-banner { padding: 20px; }
+  #tarifs .pricing-express-action { align-items: stretch; flex-direction: column; }
+  #tarifs .pricing-express-action .launch-offer-cta { width: 100%; min-height: 48px; font-size: 15px; }
+  #tarifs .tariff-card-grid { grid-template-columns: 1fr; gap: 20px; }
+  #tarifs .tariff-card-grid .tariff-card:last-child { grid-column: auto; width: auto; justify-self: stretch; }
   #tarifs .tariff-card { padding: 24px; }
   #tarifs .tariff-card h3 { font-size: 23px; }
   #tarifs .tariff-rate strong { font-size: 40px; }
   #tarifs .tariff-card-top .price-type { font-size: 9px; }
+  #tarifs .pricing-punctual { margin-top: 36px; padding-top: 24px; }
+  #tarifs .pricing-punctual-grid { grid-template-columns: 1fr; gap: 16px; }
+  #tarifs .pricing-punctual-grid .pricing-audit-card,#tarifs .pricing-punctual-grid .pricing-project-card { padding: 24px; }
+  #tarifs .pricing-punctual-grid .audit-booking-link { min-height: 48px; font-size: 15px; }
   #tarifs .maintenance-tier-list>div { gap: 8px; }
   #tarifs .maintenance-tier-list>div>span { font-size: 13px; }
   #tarifs .maintenance-tier-list strong { font-size: 23px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  #tarifs .tariff-card:hover,#tarifs .audit-booking-link:hover { transform: none; }
+  #tarifs .tariff-card:hover,#tarifs .pricing-punctual-grid .audit-booking-link:hover { transform: none; }
   #tarifs .tariff-button { transition: none; }
+  #tarifs .pricing-punctual-grid .audit-booking-link { transition: none; }
   #tarifs .tariff-button:hover,#tarifs .tariff-button:active { transform: none; }
   #tarifs .tariff-button::before { display: none; }
 }
@@ -719,3 +753,347 @@ html.offer-dialog-visible { overflow: hidden; scrollbar-gutter: stable; }
     white-space: normal;
   }
 }
+
+/* Photographic hero: restrained motion inside a fixed, full-screen frame. */
+.hero.hero-photo-motion .hero-photo {
+  object-position: 55% center;
+  filter: saturate(.48) brightness(.82) contrast(1.04);
+  transform: scale(1);
+  transition: none;
+  animation: none;
+}
+.hero.hero-photo-motion .hero-overlay {
+  background: linear-gradient(90deg,rgba(11,17,23,.56),rgba(11,17,23,.52)),
+    linear-gradient(0deg,rgba(11,17,23,.45),transparent 40%,rgba(11,17,23,.12));
+}
+.hero.hero-photo-motion[data-motion="on"] .hero-photo {
+  animation: network-photo-drift 24s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.hero.hero-photo-motion[data-paused="true"] .hero-photo,
+.hero.hero-photo-motion[data-offscreen="true"] .hero-photo { animation-play-state: paused; }
+@keyframes network-photo-drift {
+  from { transform: scale(1); }
+  to { transform: scale(1.075); }
+}
+.hero-motion-toggle {
+  position: absolute;
+  z-index: 4;
+  top: 114px;
+  right: max(28px,calc((100vw - 1200px)/2));
+  min-height: 44px;
+  max-width: calc(100% - 48px);
+  padding: 10px 15px;
+  border: 1px solid #ffffff78;
+  border-radius: 5px;
+  background: #111820db;
+  color: #eef2f5;
+  font: 500 12px/1.5 'DM Sans',sans-serif;
+  cursor: pointer;
+}
+.hero-motion-toggle[hidden] { display: none!important; }
+.hero-motion-toggle:hover { background: #253441; border-color: #e0e7ed; }
+.hero-motion-toggle:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+@media (max-width:900px) {
+  .hero.hero-photo-motion .hero-photo { object-position: 68% center; animation: none; transform: none; will-change: auto; }
+  .hero-motion-toggle { display: none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero.hero-photo-motion .hero-photo { animation: none!important; transform: none; will-change: auto; }
+  .hero-motion-toggle { display: none; }
+}
+
+/* Regional photograph: the service message stays central and legible. */
+.hero.hero-regional .hero-photo { object-position: 52% center; filter: saturate(.72) brightness(.9) contrast(1.02); }
+.hero.hero-regional .hero-overlay {
+  background: linear-gradient(90deg,rgba(10,18,26,.59),rgba(10,18,26,.57)),
+    linear-gradient(0deg,rgba(10,18,26,.36),transparent 40%,rgba(10,18,26,.14));
+}
+.hero-regional .hero-inner { align-items: center; justify-content: center; padding: 145px 40px 110px; }
+.hero-regional .hero-copy { width: min(100%,1150px); max-width: 1150px; margin-inline: auto; text-align: center; }
+.hero-regional .hero-kicker,.hero-regional .hero-actions { justify-content: center; }
+.hero-regional h1 { max-width: 1100px; margin-inline: auto; font-size: clamp(52px,6.6vw,96px); line-height: 1.07; }
+.hero-regional .hero-lead { max-width: 760px; margin-inline: auto; }
+@media (max-width:900px) {
+  .hero.hero-regional .hero-photo { object-position: 54% center; }
+  .hero-regional .hero-inner { padding: 125px 25px 100px; }
+  .hero-regional h1 { font-size: clamp(40px,7vw,64px); }
+  .hero-regional .hero-lead { font-size: 17px; }
+}
+@media (max-width:480px) {
+  .hero-regional .hero-inner { padding: 114px 23px 85px; }
+  .hero-regional h1 { font-size: clamp(37px,9vw,43px); }
+  .hero-regional .hero-lead { font-size: 16px; line-height: 1.75; }
+  .hero-regional .hero-actions { margin-top: 28px; }
+  .hero-regional .hero-caption { gap: 12px; font-size: 8px; line-height: 1.6; }
+}
+
+/* Trust markers replace the former numbered strip beneath the hero. */
+.trust-strip.trust-assurances { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; gap: 30px; padding: 25px max(24px,calc((100vw - 1200px)/2)); overflow: visible; }
+.trust-assurances>div { display: flex; align-items: center; justify-content: center; gap: 13px; min-width: 0; }
+.trust-assurances .trust-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: 0 0 44px; border-radius: 50%; background: #edf2f5; color: #48677e; }
+.trust-assurances .trust-icon svg { width: 22px; height: 22px; display: block; }
+.trust-assurances b { font-size: 14px; line-height: 1.6; font-weight: 600; color: #283540; white-space: normal; }
+@media (max-width:760px) {
+  .trust-strip.trust-assurances { grid-template-columns: 1fr; gap: 17px; padding: 26px 24px; }
+  .trust-assurances>div { justify-content: flex-start; width: min(100%,310px); margin-inline: auto; }
+}
+
+/* Questions / réponses: restored two-column accordion before contact. */
+.home-faq { margin-inline: auto; padding-block: 76px; scroll-margin-top: 105px; }
+.home-faq .faq-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; }
+.home-faq h2 { font-size: clamp(30px,3vw,42px); line-height: 1.2; letter-spacing: -.04em; margin: 0; }
+.home-faq .faq-items { min-width: 0; }
+.home-faq details { border-bottom: 1px solid #dce2e6; padding: 0 0 8px; margin-bottom: 8px; }
+.home-faq summary { min-height: 56px; padding: 14px 15px 14px 0; color: #202b34; font-size: 17px; line-height: 1.7; font-weight: 600; cursor: pointer; }
+.home-faq summary:hover { color: #35566e; }
+.home-faq summary:focus-visible { outline: 3px solid #557b9a; outline-offset: 4px; border-radius: 3px; }
+.home-faq details p { margin: 12px 0 20px; font-size: 16px; line-height: 1.9; color: #425969; }
+@media (max-width:900px) {
+  .home-faq .faq-layout { display: block; }
+  .home-faq h2 { margin-bottom: 25px; }
+}
+@media (max-width:650px) {
+  .home-faq { padding-block: 50px; }
+  .home-faq summary { font-size: 16px; }
+}
+
+/* Keep the portrait and copy on the same content grid as neighboring sections. */
+@media (min-width:761px) {
+  .about.section-wrap { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: stretch; }
+  .about-photo { width: 100%; max-width: 410px; height: auto; min-height: 0; justify-self: start; align-self: stretch; }
+}
+@media (min-width:1000px) {
+  .about.section-wrap { grid-template-columns: minmax(0,410px) minmax(0,1fr); }
+}
+@media (max-width:760px) {
+  .about-photo { justify-self: start; }
+}
+
+/* The profession and the local coverage have distinct, readable lines. */
+.hero-regional .hero-profession { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; column-gap: 12px; row-gap: 11px; max-width: 1050px; margin-inline: auto; }
+.hero-profession>span { flex-shrink: 0; }
+.hero-profession>b { max-width: calc(100% - 24px); color: #f0f3f5; font: 600 clamp(17px,1.35vw,20px)/1.6 'DM Sans',sans-serif; letter-spacing: .55px; }
+.hero-profession>small { flex-basis: 100%; color: #e0e7ed; font: 500 clamp(15px,1.1vw,17px)/1.75 'DM Sans',sans-serif; letter-spacing: .35px; }
+@media (max-width:640px) {
+  .hero-profession>b { font-size: 16px; line-height: 1.6; letter-spacing: .2px; }
+  .hero-profession>small { font-size: 14px; line-height: 1.8; letter-spacing: .1px; }
+}
+
+/* Hero d’accueil : l’illustration technique soutient le message sans le concurrencer. */
+.hero.hero-commercial .hero-photo { object-position: 72% center; filter: saturate(.72) brightness(.78) contrast(1.03); }
+.hero.hero-commercial .hero-overlay {
+  background: linear-gradient(90deg,rgba(10,18,26,.88) 0%,rgba(10,18,26,.80) 31%,rgba(10,18,26,.46) 63%,rgba(10,18,26,.23) 100%),
+    linear-gradient(0deg,rgba(10,18,26,.40),rgba(10,18,26,.08) 46%,rgba(10,18,26,.20));
+}
+.hero-commercial .hero-inner { justify-content: flex-start; }
+.hero-commercial .hero-copy { width: min(100%,790px); max-width: 790px; margin: 0; text-align: left; }
+.hero-commercial .hero-kicker,.hero-commercial .hero-actions { justify-content: flex-start; }
+.hero-commercial h1 { max-width: 830px; margin-left: 0; margin-right: 0; }
+.hero-commercial .hero-lead { max-width: 690px; margin-left: 0; margin-right: 0; }
+@media (max-width:900px) {
+  .hero.hero-commercial .hero-photo { object-position: 68% center; filter: saturate(.64) brightness(.62) contrast(1.04); }
+  .hero.hero-commercial .hero-overlay {
+    background: linear-gradient(90deg,rgba(10,18,26,.68),rgba(10,18,26,.54)),
+      linear-gradient(0deg,rgba(10,18,26,.55),rgba(10,18,26,.24) 48%,rgba(10,18,26,.32));
+  }
+  .hero-commercial .hero-inner { justify-content: center; }
+  .hero-commercial .hero-copy { width: min(100%,790px); margin-inline: auto; text-align: center; }
+  .hero-commercial .hero-kicker,.hero-commercial .hero-actions { justify-content: center; }
+  .hero-commercial h1,.hero-commercial .hero-lead { margin-left: auto; margin-right: auto; }
+}
+
+
+/* Accueil : visuel de salle serveurs fourni, assombri et désaturé pour le contraste. */
+.hero.hero-admin-visual {
+  position:relative;
+  display:flex;
+  height:auto;
+  min-height:max(100svh,48vw);
+  max-height:none;
+  padding:0;
+  overflow:hidden;
+  isolation:isolate;
+  background:#171a1f;
+}
+.hero.hero-admin-visual .hero-visual {
+  position:absolute;
+  z-index:0;
+  inset:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  isolation:isolate;
+  border:0;
+  border-radius:0;
+  background:#202226;
+  box-shadow:none;
+}
+.hero.hero-admin-visual .hero-visual-photo {
+  position:absolute;
+  z-index:0;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  filter:saturate(.58) brightness(.76) contrast(1.06);
+  transform:none;
+  animation:none;
+}
+.hero.hero-admin-visual .hero-visual::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(13,17,21,.78) 0%,rgba(13,17,21,.69) 34%,rgba(13,17,21,.54) 52%,rgba(13,17,21,.2) 76%,rgba(13,17,21,.1) 100%),
+    linear-gradient(0deg,rgba(13,17,21,.56),transparent 35%,rgba(13,17,21,.18));
+}
+.hero.hero-admin-visual .hero-visual::after { content:none; }
+.hero.hero-admin-visual .hero-inner {
+  position:relative;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  width:min(100% - 48px,1240px);
+  min-height:max(100svh,48vw);
+  height:auto;
+  margin-inline:auto;
+  padding:142px 0 112px;
+}
+.hero.hero-admin-visual .hero-copy { width:min(68%,860px); max-width:860px; margin:0; padding:0; text-align:left; }
+.hero.hero-admin-visual .hero-kicker { justify-content:flex-start; flex-wrap:wrap; row-gap:8px; margin-bottom:28px; color:#e0e5e9; font-size:13px; letter-spacing:.8px; text-shadow:0 1px 14px rgba(0,0,0,.5); }
+.hero.hero-admin-visual .hero-kicker>span { background:#a8c4d9; box-shadow:0 0 0 5px rgba(168,196,217,.15); }
+.hero.hero-admin-visual .hero-profession>b { display:inline-flex; max-width:calc(100% - 24px); align-items:center; padding:8px 14px; border:1px solid rgba(255,255,255,.92); border-radius:999px; color:#17212a; background:#fff; font-size:clamp(16px,1.15vw,19px); line-height:1.3; letter-spacing:.1px; text-shadow:none; }
+.hero.hero-admin-visual .hero-profession>small { flex-basis:100%; padding-left:17px; color:#e3e8ec; font-size:clamp(13px,1vw,15px); letter-spacing:.15px; }
+.hero.hero-admin-visual h1 { max-width:860px; font-size:clamp(58px,6.1vw,90px); line-height:1.01; letter-spacing:-.064em; text-align:left; text-shadow:0 3px 28px rgba(0,0,0,.34); }
+.hero.hero-admin-visual .hero-lead { max-width:690px; margin:27px 0 0; color:#f0f2f4; font-size:clamp(18px,1.45vw,22px); line-height:1.58; text-align:left; text-shadow:0 2px 20px rgba(0,0,0,.38); }
+.hero.hero-admin-visual .hero-actions { justify-content:flex-start; align-items:center; gap:24px; margin-top:32px; }
+.hero.hero-admin-visual .hero-caption { z-index:4; color:#e3e8ec; }
+
+@media (max-width:1050px) and (min-width:761px) {
+  .hero.hero-admin-visual .hero-copy { width:68%; }
+  .hero.hero-admin-visual h1 { font-size:clamp(48px,6.2vw,70px); }
+}
+@media (max-width:760px) {
+  .hero.hero-admin-visual { display:flex; flex-direction:column; height:auto; min-height:0; }
+  .hero.hero-admin-visual .hero-inner { order:1; width:min(100% - 40px,680px); min-height:0; padding:120px 0 30px; }
+  .hero.hero-admin-visual .hero-copy { width:100%; max-width:680px; }
+  .hero.hero-admin-visual h1 { max-width:640px; font-size:clamp(46px,9.5vw,68px); }
+  .hero.hero-admin-visual .hero-lead { max-width:620px; font-size:17px; }
+  .hero.hero-admin-visual .hero-actions { gap:18px; margin-top:26px; }
+  .hero.hero-admin-visual .hero-visual { position:relative; inset:auto; order:2; width:min(100% - 40px,680px); height:auto; aspect-ratio:16 / 9; margin:0 auto 82px; border-radius:8px; box-shadow:0 22px 54px rgba(0,0,0,.3); }
+  .hero.hero-admin-visual .hero-visual-photo { object-position:center; }
+  .hero.hero-admin-visual .hero-caption { bottom:20px; left:20px; right:20px; align-items:flex-start; gap:7px; font-size:8px; }
+}
+@media (max-width:560px) {
+  .hero.hero-admin-visual .hero-inner { padding-top:108px; padding-bottom:26px; }
+  .hero.hero-admin-visual .hero-kicker { margin-bottom:20px; }
+  .hero.hero-admin-visual .hero-kicker { font-size:12px; }
+  .hero.hero-admin-visual .hero-profession>b { padding:7px 11px; font-size:15px; }
+  .hero.hero-admin-visual .hero-profession>small { font-size:12px; }
+  .hero.hero-admin-visual h1 { font-size:clamp(44px,11.4vw,56px); }
+  .hero.hero-admin-visual .hero-lead { font-size:17px; line-height:1.56; }
+  .hero.hero-admin-visual .hero-actions { align-items:flex-start; flex-wrap:wrap; gap:16px; margin-top:22px; }
+  .hero.hero-admin-visual .hero-visual { margin-bottom:92px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero.hero-admin-visual .hero-visual-photo { animation:none; transform:none; }
+}
+
+/* Accueil sur téléphone : conserver toute la perspective du centre de données. */
+@media (max-width:760px) {
+  .hero.hero-admin-visual {
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    min-height:0;
+    background:#171a1f;
+  }
+  .hero.hero-admin-visual .hero-visual {
+    position:relative;
+    inset:auto;
+    order:0;
+    flex:none;
+    width:100%;
+    height:auto;
+    max-height:340px;
+    aspect-ratio:1000 / 563;
+    margin:72px 0 0;
+    border-radius:0;
+    box-shadow:none;
+    background:#171a1f;
+  }
+  .hero.hero-admin-visual .hero-visual-photo {
+    object-fit:cover;
+    object-position:center 55%;
+    filter:saturate(.85) contrast(1.02);
+    transform:none;
+    animation:none;
+  }
+  .hero.hero-admin-visual .hero-visual::before {
+    background:linear-gradient(0deg,rgba(23,26,31,.22),transparent 25%);
+  }
+  .hero.hero-admin-visual .hero-inner {
+    order:1;
+    width:calc(100% - 40px);
+    min-height:0;
+    padding:25px 0 42px;
+  }
+  .hero.hero-admin-visual .hero-copy { width:100%; max-width:none; }
+  .hero.hero-admin-visual .hero-kicker { margin-bottom:18px; row-gap:7px; }
+  .hero.hero-admin-visual .hero-profession>b { font-size:14px; padding:7px 11px; }
+  .hero.hero-admin-visual .hero-profession>small { font-size:12px; line-height:1.55; }
+  .hero.hero-admin-visual h1 { font-size:clamp(34px,9.5vw,52px); letter-spacing:-.055em; }
+  .hero.hero-admin-visual .hero-lead { margin-top:18px; font-size:16px; line-height:1.6; }
+  .hero.hero-admin-visual .hero-actions { margin-top:22px; gap:14px 18px; }
+  .hero.hero-admin-visual .hero-actions { flex-direction:row; align-items:center; flex-wrap:wrap; }
+  .hero.hero-admin-visual .hero-caption,
+  .hero.hero-admin-visual .scroll-cue { display:none; }
+  html:not(.js) .site-home .hero.hero-admin-visual .hero-visual { margin-top:0; }
+}
+
+
+/* A single, integrated footer keeps tariff notes attached to the offers. */
+#tarifs .tariff-footer { margin-top: 26px; padding-top: 12px; border-top: 0; }
+#tarifs .tariff-footer-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 12px; border-bottom: 0; }
+#tarifs .tariff-footer-main p { margin: 0; color: #536978; font-size: 14px; line-height: 1.65; }
+#tarifs .tariff-footer-main .button { flex: 0 0 auto; min-height: 46px; justify-content: center; padding-inline: 22px; }
+#tarifs .tariff-footer-details { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+#tarifs .tariff-footer-details p { display: flex; align-items: center; margin: 0; padding: 14px 18px; color: #657681; font-size: 12px; line-height: 1.6; }
+#tarifs .tariff-footer-details p:first-child { padding-left: 0; }
+#tarifs .tariff-footer-details p + p { border-left: 0; }
+@media (max-width: 700px) {
+  #tarifs .tariff-footer { margin-top: 22px; padding-top: 8px; }
+  #tarifs .tariff-footer-main { align-items: stretch; flex-direction: column; gap: 13px; }
+  #tarifs .tariff-footer-main .button { width: 100%; }
+  #tarifs .tariff-footer-details { grid-template-columns: 1fr; }
+  #tarifs .tariff-footer-details p, #tarifs .tariff-footer-details p:first-child { padding: 11px 0; }
+  #tarifs .tariff-footer-details p + p { border-top: 0; border-left: 0; }
+}
+
+/* Home page: remove full-width section divider rules while keeping cards intact. */
+body.site-home .trust-strip,
+body.site-home .home-paths,
+body.site-home .home-method,
+body.site-home .home-guides {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  border-block: 0 !important;
+}
+body.site-home .home-sector-strip,
+body.site-home .home-method .contact-steps li,
+body.site-home .home-faq details,
+body.site-home .coverage-towns li,
+body.site-home .coverage-footer,
+body.site-home .contact-home .contact-method,
+body.site-home .contact-home .contact-area,
+body.site-home .service-area-note {
+  border-top: 0 !important;
+}
+body.site-home .home-faq details { border-bottom: 0 !important; }
+body.site-home .coverage-communes { border-top: 0 !important; border-bottom: 0 !important; }
+body.site-home #tarifs .pricing-express-action { border-top: 0 !important; }

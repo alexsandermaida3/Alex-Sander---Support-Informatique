@@ -153,7 +153,7 @@ body{background:#fff;color:var(--ink)}.site-header.scrolled{background:rgba(255,
 
 .local-page { background: #fff; color: #263541; }
 .local-page .site-header { position: absolute; }
-.local-hero { min-height: 590px; padding: 130px 0 82px; display: flex; align-items: center; overflow: hidden; background: linear-gradient(95deg,#101a24e8 0%,#172330e6 48%,#172330bf 100%),url("server-room-hero.jpg") center 46%/cover no-repeat; color: #fff; }
+.local-hero { min-height: 590px; padding: 130px 0 82px; display: flex; align-items: center; overflow: hidden; background: linear-gradient(95deg,#101a24e8 0%,#172330e6 48%,#172330bf 100%); color: #fff; }
 .local-hero-inner { width: 100%; position: relative; }
 .local-breadcrumb { margin: 0 0 38px; color: #c2ced7; font-size: 11px; }
 .local-breadcrumb a { color: #fff; }
@@ -761,7 +761,7 @@ body { background: #fff; color: var(--ink); }
 .footer,.legal-footer { background: #121519; }
 .footer>div a:first-child { color: #d0d5da; }
 
-.local-hero { background-image: linear-gradient(95deg,rgba(19,22,26,.94),rgba(28,32,37,.88) 52%,rgba(25,28,33,.76)),url("server-room-hero.jpg"); }
+.local-hero { background-image: linear-gradient(95deg,rgba(19,22,26,.94),rgba(28,32,37,.88) 52%,rgba(25,28,33,.76)); }
 .local-process { background: #f1f3f4; }
 .local-process h2 span { color: #737e88; }
 .local-feature-grid article,.local-process aside { border-color: #dfe2e5; }
@@ -1174,7 +1174,7 @@ body { background: #fff; color: var(--ink); }
 @media(max-width:760px) { .contact .contact-actions { max-width: 100%; } }
 
 /* Page Renfort : reprend le visuel d’infrastructure et le bandeau centré de l’accueil. */
-.renfort-page .local-hero { min-height: 650px; padding: 138px 0 78px; background: linear-gradient(90deg,rgba(17,22,29,.7),rgba(17,22,29,.64) 52%,rgba(17,22,29,.7)),url("hero-server-room-v2.png") center 52%/cover no-repeat; }
+.renfort-page .local-hero { min-height: 650px; padding: 138px 0 78px; background: linear-gradient(90deg,rgba(17,22,29,.7),rgba(17,22,29,.64) 52%,rgba(17,22,29,.7)); }
 .renfort-page .local-hero-inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .renfort-page .local-breadcrumb { align-self: center; margin: 0 0 31px; }
 .renfort-page .local-hero .eyebrow { margin: 0 0 12px; }

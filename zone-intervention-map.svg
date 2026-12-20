@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc">
+  <title id="title">Secteur d’intervention autour de Jonquières-Saint-Vincent</title>
+  <desc id="desc">Carte schématique indiquant les villes principales et quelques communes autour de Jonquières-Saint-Vincent. Le rayon routier habituel est d’environ 45 kilomètres. Orange est étudiée au cas par cas.</desc>
+  <defs>
+    <linearGradient id="land" x2="1" y2="1"><stop stop-color="#f1f3f0"/><stop offset="1" stop-color="#e6ece9"/></linearGradient>
+    <linearGradient id="reach" x2="1" y2="1"><stop stop-color="#b8ccd0" stop-opacity=".48"/><stop offset="1" stop-color="#b8ccd0" stop-opacity=".08"/></linearGradient>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#6e817f" opacity=".16"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="11" flood-color="#33434a" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1120" height="700" fill="url(#land)"/>
+  <rect width="1120" height="700" fill="url(#grain)"/>
+  <!-- Relief contours and the Rhône / Gardon water system -->
+  <g fill="none" stroke="#cdd7d3" stroke-width="1.3" opacity=".72">
+    <path d="M-45 158C104 102 170 190 293 146s186-101 307-48 178 84 299 29 187-34 280 2"/>
+    <path d="M-36 180c133-42 202 44 319 7s185-112 302-63 179 84 290 36 196-42 275-11"/>
+    <path d="M-50 554c122-76 224-47 326 3s189 54 299-4 221-40 322 17 176 45 267-10"/>
+    <path d="M-30 581c120-62 206-31 314 18s198 46 305-11 210-36 310 16 179 45 257-4"/>
+    <path d="M79 0c52 100 41 192-16 279s-37 195 23 283 84 108 63 177"/>
+    <path d="M1014-25c-80 94-82 179-34 266s57 187 9 269-78 112-51 206"/>
+  </g>
+  <path d="M952-20c-12 116-58 164-86 239s-12 117 25 159 34 99-18 166-67 103-65 180" fill="none" stroke="#a8c3c7" stroke-width="15" opacity=".42"/>
+  <path d="M952-20c-12 116-58 164-86 239s-12 117 25 159 34 99-18 166-67 103-65 180" fill="none" stroke="#f6faf9" stroke-width="4" opacity=".86"/>
+  <text x="906" y="335" fill="#789399" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" transform="rotate(67 906 335)">RHÔNE</text>
+  <!-- Indicative local coverage: a soft, non-circular regional shape, not a precise radius boundary -->
+  <path d="M174 134c137-93 364-101 537-38 121 44 195 137 191 246-3 92-78 200-182 253-146 73-375 65-521-11-128-67-193-167-164-283 20-79 66-127 139-167Z" fill="url(#reach)" stroke="#7897a2" stroke-width="2" stroke-dasharray="5 9" opacity=".9"/>
+  <!-- Main roads -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M160 356C275 321 376 334 517 368s249 57 443 82" stroke="#fff" stroke-width="12"/>
+    <path d="M160 356C275 321 376 334 517 368s249 57 443 82" stroke="#b9c1bf" stroke-width="2"/>
+    <path d="M525 369C552 285 597 209 679 151s125-91 216-119" stroke="#fff" stroke-width="10"/>
+    <path d="M525 369C552 285 597 209 679 151s125-91 216-119" stroke="#c3cac8" stroke-width="2"/>
+    <path d="M520 369C463 276 402 212 335 181s-126-47-208-40" stroke="#fff" stroke-width="10"/>
+    <path d="M520 369C463 276 402 212 335 181s-126-47-208-40" stroke="#c3cac8" stroke-width="2"/>
+    <path d="M515 373C496 459 470 522 425 598" stroke="#fff" stroke-width="10"/>
+    <path d="M515 373C496 459 470 522 425 598" stroke="#c3cac8" stroke-width="2"/>
+    <path d="M208 364C242 431 287 475 366 507s160 36 239 9 147-76 189-121" stroke="#fff" stroke-width="8"/>
+    <path d="M208 364C242 431 287 475 366 507s160 36 239 9 147-76 189-121" stroke="#cbd1cf" stroke-width="1.5"/>
+    <path d="M372 185c-28 71-22 125 15 169s75 74 101 136" stroke="#fff" stroke-width="7"/>
+    <path d="M372 185c-28 71-22 125 15 169s75 74 101 136" stroke="#cbd1cf" stroke-width="1.5"/>
+  </g>
+  <g fill="#718087" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">
+    <text x="276" y="328">A9</text><text x="735" y="122">A7</text><text x="293" y="185">D6086</text><text x="670" y="435">D999</text>
+  </g>
+  <!-- Secondary towns -->
+  <g fill="#50636a" font-family="Arial,sans-serif" font-size="12">
+    <g><circle cx="278" cy="280" r="4" fill="#829ba1"/><text x="240" y="270">Remoulins</text></g>
+    <g><circle cx="359" cy="251" r="4" fill="#829ba1"/><text x="326" y="239">Montfrin</text></g>
+    <g><circle cx="403" cy="307" r="4" fill="#829ba1"/><text x="358" y="296">Meynes</text></g>
+    <g><circle cx="600" cy="269" r="4" fill="#829ba1"/><text x="611" y="267">Aramon</text></g>
+    <g><circle cx="649" cy="313" r="4" fill="#829ba1"/><text x="660" y="311">Boulbon</text></g>
+    <g><circle cx="714" cy="345" r="4" fill="#829ba1"/><text x="724" y="341">Graveson</text></g>
+    <g><circle cx="683" cy="389" r="4" fill="#829ba1"/><text x="692" y="405">Maillane</text></g>
+    <g><circle cx="778" cy="395" r="4" fill="#829ba1"/><text x="789" y="393">Eyragues</text></g>
+    <g><circle cx="453" cy="450" r="4" fill="#829ba1"/><text x="402" y="440">Bellegarde</text></g>
+    <g><circle cx="338" cy="215" r="4" fill="#829ba1"/><text x="285" y="207">Vers-Pont-du-Gard</text></g>
+    <g><circle cx="740" cy="489" r="4" fill="#829ba1"/><text x="751" y="488">Saint-Étienne-du-Grès</text></g>
+    <g><circle cx="834" cy="486" r="4" fill="#829ba1"/><text x="846" y="483">Saint-Rémy-de-Provence</text></g>
+    <g><circle cx="367" cy="492" r="4" fill="#829ba1"/><text x="324" y="482">Garons</text></g>
+    <g><circle cx="819" cy="277" r="4" fill="#829ba1"/><text x="830" y="275">Villeneuve-lès-Avignon</text></g>
+    <g><circle cx="575" cy="483" r="4" fill="#829ba1"/><text x="585" y="501">Fourques</text></g>
+  </g>
+  <!-- Cities and service base -->
+  <g filter="url(#shadow)" font-family="Arial,sans-serif">
+    <g transform="translate(110 346)"><circle r="9" fill="#526f83"/><circle r="3" fill="#fff"/><rect x="-42" y="-43" width="84" height="27" rx="13.5" fill="#fff"/><text x="0" y="-25" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.2" fill="#26333a">NÎMES</text></g>
+    <g transform="translate(965 439)"><circle r="9" fill="#526f83"/><circle r="3" fill="#fff"/><rect x="-40" y="-44" width="80" height="27" rx="13.5" fill="#fff"/><text x="0" y="-26" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.2" fill="#26333a">ARLES</text></g>
+    <g transform="translate(909 94)"><circle r="9" fill="#526f83"/><circle r="3" fill="#fff"/><rect x="-43" y="-44" width="86" height="27" rx="13.5" fill="#fff"/><text x="0" y="-26" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.2" fill="#26333a">AVIGNON</text></g>
+    <g transform="translate(736 364)"><circle r="8" fill="#526f83"/><circle r="2.5" fill="#fff"/><rect x="-53" y="-43" width="106" height="27" rx="13.5" fill="#fff"/><text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="700" letter-spacing=".7" fill="#26333a">TARASCON</text></g>
+    <g transform="translate(670 334)"><circle r="8" fill="#526f83"/><circle r="2.5" fill="#fff"/><rect x="-55" y="-42" width="110" height="27" rx="13.5" fill="#fff"/><text x="0" y="-24" text-anchor="middle" font-size="11" font-weight="700" letter-spacing=".7" fill="#26333a">BEAUCAIRE</text></g>
+    <g transform="translate(522 367)"><circle r="26" fill="#5b7d91" opacity=".15"/><circle r="17" fill="#fff" stroke="#526f83" stroke-width="2"/><circle r="7" fill="#526f83"/><rect x="-100" y="31" width="200" height="48" rx="8" fill="#20282e"/><text x="0" y="51" text-anchor="middle" font-size="11" font-weight="700" letter-spacing=".6" fill="#fff">JONQUIÈRES-SAINT-VINCENT</text><text x="0" y="68" text-anchor="middle" font-size="9" letter-spacing="1.4" fill="#b8c8d0">POINT DE DÉPART</text></g>
+  </g>
+  <!-- Outside normal area -->
+  <g transform="translate(972 31)" font-family="Arial,sans-serif"><circle r="5" fill="#b78c5a"/><text x="13" y="4" font-size="12" font-weight="700" fill="#71614d">Orange · sur étude</text><path d="M-8 15C-44 38-57 62-61 92" fill="none" stroke="#b78c5a" stroke-width="1.5" stroke-dasharray="4 5"/></g>
+  <g transform="translate(48 647)" font-family="Arial,sans-serif"><rect width="348" height="30" rx="15" fill="#fff" opacity=".86"/><circle cx="18" cy="15" r="4" fill="#526f83"/><text x="31" y="19" font-size="11" letter-spacing=".6" fill="#58666c">SECTEUR HABITUEL · ENV. 45 KM PAR LA ROUTE</text></g>
+  <g transform="translate(1068 54)" font-family="Arial,sans-serif" fill="#67777c"><text y="0" text-anchor="middle" font-size="11" font-weight="700">N</text><path d="M0 7-5 22 0 19 5 22Z" fill="#778b8e"/></g>
+</svg>

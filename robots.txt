@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# GPTBot : décision indépendante du propriétaire, aucune règle spécifique ajoutée.
+Sitemap: https://alexsander-it.fr/sitemap.xml

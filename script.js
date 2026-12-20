@@ -12,6 +12,7 @@ if (menuButton && nav) {
   nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
     nav.classList.remove('open');
     menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Ouvrir le menu');
   }));
 }
 
@@ -28,7 +29,7 @@ const reducedMotionPreference = window.matchMedia('(prefers-reduced-motion: redu
 const prefersReducedMotion = reducedMotionPreference.matches;
 const scrollZoomSections = [
   { section: document.querySelector('.renfort-hero'), imageSelector: '.renfort-hero-photo', property: '--renfort-scroll-scale', zoom: 0.02 },
-  { section: document.querySelector('.hero-home'), imageSelector: '.hero-photo', property: '--home-scroll-scale', zoom: 0.045 }
+  { section: document.querySelector('.hero-home:not(.hero-photo-motion)'), imageSelector: '.hero-photo', property: '--home-scroll-scale', zoom: 0.045 }
 ].map(item => ({ ...item, image: item.section?.querySelector(item.imageSelector) })).filter(item => item.section && item.image);
 scrollZoomSections.forEach(({ section, image, property, zoom }) => {
   let zoomFrame = 0;
@@ -54,7 +55,7 @@ scrollZoomSections.forEach(({ section, image, property, zoom }) => {
 });
 if (!prefersReducedMotion && 'IntersectionObserver' in window) {
   const revealItems = document.querySelectorAll(
-    '.offer-route, .offer-section-heading, .trust-strip>div, .service-card, .section-heading, .audience-routes a, .audience-group, .competence-grid article, .lab-project, .method-grid article, .method-note, .audit-offer, .local-page-card, .service-area-card, .local-feature-grid article, .price-card, .mission-detail-grid article, .offer-price-card, .maintenance-levels article, .maintenance-includes article, .travel-zones article, .full-audit-card, .project-quote-panel, .reinforcement-details article, .reinforcement-rate, .renfort-steps article, .about-photo, .about-copy'
+    '.offer-route, .offer-section-heading, .trust-strip>div, .service-card, .section-heading, .audience-routes a, .audience-group, .competence-grid article, .lab-project, .method-grid article, .method-note, .audit-offer, .local-page-card, .service-area-card, .local-feature-grid article, .price-card, .mission-detail-grid article, .offer-price-card, .maintenance-levels article, .maintenance-includes article, .travel-zones article, .full-audit-card, .project-quote-panel, .reinforcement-details article, .reinforcement-rate, .renfort-steps article, .about-photo, .about-copy, .sales-split>div:first-child, .sales-section-intro, .sales-mission-grid article, .sales-steps li'
   );
   revealItems.forEach(item => {
     item.classList.add('reveal');
@@ -79,10 +80,10 @@ function prepareContactRequest(requestType) {
     projet: { value: 'Mission projet / évolution technique', subject: 'Demande de mission projet - site web' },
     depannage: { value: 'Dépannage ponctuel', subject: 'Demande de dépannage - site web' },
     maintenance: { value: 'Forfait mensuel', subject: 'Demande de forfait maintenance - site web' },
-    renfort: { value: 'Renfort informatique', subject: 'Demande de renfort informatique - site web' },
+    renfort: { value: 'Renfort informatique', subject: 'Demande de référent informatique externalisé - site web' },
     audit: { value: 'Audit informatique complet', subject: 'Demande d’audit informatique complet - site web' },
-    express: { value: 'Audit express offert (30 min)', subject: 'Demande d’audit express offert - site web' }
-  }[requestType];
+    express: { value: 'Premier échange gratuit (30 min)', subject: 'Demande de premier échange gratuit - site web' }
+  }[requestType] || (requestType ? { value: 'Premier échange', subject: 'Demande d’accompagnement - site web' } : null);
   if (requestDetails) {
     const needSelect = leadForm.querySelector('[name="need_type"]');
     const subject = leadForm.querySelector('[name="_subject"]');
@@ -126,6 +127,7 @@ if (leadForm) {
           status.setAttribute('data-fs-active', '');
         }
         leadForm.reset();
+        document.dispatchEvent(new CustomEvent('lead:sent'));
       } catch (error) {
         if (errorBox) {
           errorBox.textContent = error.message || 'Un problème de connexion empêche l’envoi. Réessayez ou contactez Alex par téléphone ou e-mail.';
@@ -193,7 +195,7 @@ if (offerDialog && offerDialogContent && typeof offerDialog.showModal === 'funct
   const offers = {
     depannage: { title: 'Dépannage informatique', kicker: 'INTERVENTION PONCTUELLE', request: 'depannage', action: 'Demander une intervention' },
     maintenance: { title: 'Les forfaits maintenance', kicker: 'SUIVI RÉGULIER', request: 'maintenance', action: 'Parler de mon équipe' },
-    missions: { title: 'Projets & Renfort IT', kicker: 'MISSIONS & JOURNÉES DÉDIÉES' }
+    missions: { title: 'Référent informatique externalisé', kicker: 'ACCOMPAGNEMENT RÉGULIER' }
   };
 
   document.querySelectorAll('[data-offer-dialog], [data-offer-open-travel]').forEach(trigger => {
